@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>My Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header>
+    <h1 class="logo">🍴 My Restaurant</h1>
+    <div class="lang-switch">
+      <select id="language">
+        <option value="uz">UZ</option>
+        <option value="ru">RU</option>
+        <option value="en">EN</option>
+      </select>
+    </div>
+  </header>
+
+  <!-- Ovqatlar menyusi -->
+  <section class="menu" id="ovqatlar">
+    <h2>🍽️ Ovqatlar</h2>
+    <div class="menu-grid">
+      
+      <div class="item" data-price="50000">
+        <img src="./SHASHLIK.png" alt="Ovqat 1">
+        <p>SHASHLIK</p>
+        <button class="order-btn">Buyurtma berish</button>
+      </div>
+      <div class="item" data-price="35000">
+        <img src="./OSH.webp" alt="Ovqat 2">
+        <p>OSH</p>
+        <button class="order-btn">Buyurtma berish</button>
+      </div>
+      <div class="item" data-price="45000">
+        <img src="./MANTI.webp" alt="Ovqat 3">
+        <p>MANTI</p>
+        <button class="order-btn">Buyurtma berish</button>
+      </div>
+      
+    </div>
+  </section>
+
+  
+  <section class="menu" id="shirinliklar">
+    <h2>🍰 Shirinliklar</h2>
+    <div class="menu-grid">
+      <div class="item" data-price="100000">
+        <img src="./san sebastian.jpg" alt="SAN SIBASTIAN">
+        <p></p>
+        <button class="order-btn">Buyurtma berish</button>
+      </div>
+      <div class="item" data-price="60000">
+        <img src="./pahlava.webp" alt="Shirinlik 2">
+        <p></p>
+        <button class="order-btn">Buyurtma berish</button>
+      </div>
+      <div class="item" data-price="50000">
+        <img src="./kurasan.jpg" alt="Shirinlik 2">
+        <p>Shirinlik 2</p>
+        <button class="order-btn">Buyurtma berish</button>
+      </div>
+      
+    </div>
+  </section>
+
+  
+  <section class="menu" id="ichimliklar">
+    <h2>🥤 Ichimliklar</h2>
+    <div class="menu-grid">
+      <div class="item" data-price="10000">
+        <img src="./pepsi.webp" alt="Ichimlik 1">
+        <p></p>
+        <button class="order-btn">Buyurtma berish</button>
+      </div>
+      <div class="item" data-price="15000">
+        <img src="./juice.webp" alt="Ichimlik 2">
+        <p></p>
+        <button class="order-btn">Buyurtma berish</button>
+      </div>
+            <div class="item" data-price="20000">
+        <img src="./qahva.webp" alt="Ichimlik 1">
+        <p></p>
+        <button class="order-btn">Buyurtma berish</button>
+      </div>
+      
+    </div>
+  </section>
+
+  
+  <div id="order-box" class="hidden">
+    <p id="order-text"></p>
+    <input type="text" placeholder="Telefon raqamingizni kiriting">
+  </div>
+
+  
+  <footer>
+    <p>📞 +998 77 777 21 36 | ✉️ ravshanovdavlatbek30@gmail.com</p>
+    <div class="socials">
+      <a href="https://t.me/davlatravshanov">Telegram</a> |
+      <a href="https://www.instagram.com/davlatravshanov_?igsh=a3F4dXp0eHJ5dHNs">Instagram</a> |
+      <a href="https://www.facebook.com/share/19o7Edk7JD/">Facebook</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
